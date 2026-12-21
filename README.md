@@ -57,11 +57,13 @@ Earlier: web programmer (Infomedia Nusantara), data scientist building a graph-m
 
 ## Selected work
 
-- **JULO**: consumer-lending app: loans, QRIS payments, bill payments and transaction flows
-- **Tokopedia**: home feed, search and recommendation widgets
-- **AEON Fast**: multi-finance customer payment app
-- **Yocatat**: personal daily-notes app built with Kotlin and MVVM, published on Google Play
-<!-- TODO: add Google Play links once you have confirmed each listing is still live -->
+| App | What I worked on | Get it |
+|---|---|---|
+| **JULO** | Consumer-lending app: loans, QRIS payments, bill payments and transaction flows | <a href="https://play.google.com/store/apps/details?id=com.julofinance.juloapp"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="JULO on Google Play"></a> |
+| **Tokopedia** | Home feed, search and recommendation widgets | <a href="https://play.google.com/store/apps/details?id=com.tokopedia.tkpd"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Tokopedia on Google Play"></a> |
+| **AEON Fast** | Multi-finance customer payment app | <a href="https://play.google.com/store/apps/details?id=com.aeoncredit.id.preassessment.fast"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="AEON Fast on Google Play"></a> |
+| **Starbridges Mobile** | Employee self-service attendance with face recognition, Bluetooth beacons and GPS | <a href="https://play.google.com/store/apps/details?id=id.co.indocyber.android.starbridges"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Starbridges Mobile on Google Play"></a> |
+| **Yocatat** | Personal daily-notes app built with Kotlin and MVVM (published 2020) | No longer listed |
 
 ## Certifications and recognition
 
