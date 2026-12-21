@@ -1,9 +1,74 @@
-- 👋 Hi, I’m Dhaba Widhikari, my main github profile is https://github.com/wikodhawi
-- 👀 I’m interested in Android Native Apps Development
-- 📫 How to reach me dhabawidhi@gmail.com
-- ⚡ Fun fact: ...
+<h1 align="center">Dhaba Widhikari</h1>
 
-<!---
-dhabawidhi/dhabawidhi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center">
+  <b>Senior Mobile Developer (Android)</b> · Kotlin &amp; Java · Fintech &amp; E-commerce<br>
+  8+ years building native Android apps for fintech, e-commerce and enterprise clients
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/dhaba-widhikari-55b79b110"><img src="https://img.shields.io/badge/LinkedIn-Dhaba%20Widhikari-0A66C2?style=flat-square" alt="LinkedIn"></a>
+  <a href="mailto:dhabawidhikari@gmail.com"><img src="https://img.shields.io/badge/Email-dhabawidhikari%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://gitlab.com/wikodhawi"><img src="https://img.shields.io/badge/GitLab-wikodhawi-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab"></a>
+</p>
+
+---
+
+## About me
+
+I'm an Android engineer who builds and maintains consumer apps in **Kotlin** and **Java**: lending, payments, e-commerce and enterprise tools. I've worked on large multi-module codebases, led a mobile team, and care about shipping features that hold up in production: tests, code review, clean migrations and careful releases.
+
+- 🏦 **Now:** Senior Mobile Developer at **JULO**, building loan, payment and transaction features for a consumer-lending app, with occasional contributions to the iOS app.
+- 🛒 **Before:** Android engineer at **Tokopedia** (Home, Search and Recommendation widgets) and **AEON Credit Service Indonesia** (AEON Fast).
+- 👥 **Leadership:** Team Lead of the Mobile Division at **Indocyber Global Teknologi**, delivering apps for enterprise clients.
+- 🎓 B.Sc. Computer Science, **IPB University**.
+
+## Tech stack
+
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio">
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase">
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins">
+  <img src="https://img.shields.io/badge/SonarQube-126ED3?style=flat-square&logo=sonarqubeserver&logoColor=white" alt="SonarQube">
+</p>
+
+| Area | Tools and practices |
+|---|---|
+| **Android** | Android SDK, Jetpack, MVVM, MVP, Dagger, Kotlin Coroutines, Retrofit, ViewBinding, multi-module architecture, deeplinks, Firebase Remote Config, third-party SDK integration |
+| **Device and sensors** | Face recognition, Bluetooth beacons, GPS and geolocation |
+| **Quality and delivery** | Unit testing, SonarQube, code review, CI/CD (Jenkins), release management, regression and hotfix handling |
+| **Also worked with** | React Native, Python, PHP/Laravel, ASP.NET MVC, C++, SQL (Oracle, SQL Server) |
+
+## Experience
+
+| When | Role | Company | Highlights |
+|---|---|---|---|
+| 2023 – now | Senior Mobile Developer | JULO | QRIS payments via a third-party SDK; bill payments, cash withdrawal and train tickets; digital loan agreements; Java-to-Kotlin and ViewBinding migrations |
+| 2021 – 2023 | Software Engineer, Android | Tokopedia | Home, Search and Recommendation Widget features of one of Indonesia's largest e-commerce apps |
+| 2020 – 2021 | Supervisor Programmer, Android | AEON Credit Service Indonesia | AEON Fast, a multi-finance payment app on Google Play |
+| 2017 – 2020 | Android Developer, then Team Lead, Mobile Division | Indocyber Global Teknologi | Attendance app with face recognition, beacons and GPS; Bluetooth social-distancing app; survey and knowledge-management apps for enterprise clients |
+
+Earlier: web programmer (Infomedia Nusantara), data scientist building a graph-mining model for drug prediction (Ijah Webserver), and full-stack developer on IPB University's data warehouse.
+
+## Selected work
+
+- **JULO**: consumer-lending app: loans, QRIS payments, bill payments and transaction flows
+- **Tokopedia**: home feed, search and recommendation widgets
+- **AEON Fast**: multi-finance customer payment app
+- **Yocatat**: personal daily-notes app built with Kotlin and MVVM, published on Google Play
+<!-- TODO: add Google Play links once you have confirmed each listing is still live -->
+
+## Certifications and recognition
+
+- LinkedIn Skill Assessments: **Java**, **Kotlin**, **Android**
+- Dicoding: Android Developer Expert (2021), Android Intermediate (2022), Android Jetpack Pro (2021), Jetpack Compose (2025)
+- 🏆 First rank, Java Bootcamp, Indocyber Global Teknologi (2018)
+
+---
+
+<p align="center"><sub>Open to conversations about Android engineering, mobile architecture and fintech products.</sub></p>
