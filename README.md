@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dhaba-widhikari-55b79b110"><img src="https://img.shields.io/badge/LinkedIn-Dhaba%20Widhikari-0A66C2?style=flat-square" alt="LinkedIn"></a>
+  <a href="https://github.com/wikodhawi"><img src="https://img.shields.io/badge/Main%20GitHub-wikodhawi-181717?style=flat-square&logo=github&logoColor=white" alt="Main GitHub: wikodhawi"></a>
   <a href="mailto:dhabawidhikari@gmail.com"><img src="https://img.shields.io/badge/Email-dhabawidhikari%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://gitlab.com/wikodhawi"><img src="https://img.shields.io/badge/GitLab-wikodhawi-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab"></a>
 </p>
@@ -21,6 +22,16 @@ I'm an Android engineer who builds and maintains consumer apps in **Kotlin** and
 - 🛒 **Before:** Android engineer at **Tokopedia** (Home, Search and Recommendation widgets) and **AEON Credit Service Indonesia** (AEON Fast).
 - 👥 **Leadership:** Team Lead of the Mobile Division at **Indocyber Global Teknologi**, delivering apps for enterprise clients.
 - 🎓 B.Sc. Computer Science, **IPB University**.
+
+## Where my code lives
+
+My main GitHub account is **[@wikodhawi](https://github.com/wikodhawi)**, which I've used since 2015.
+My day-to-day work is in private repositories, so the code isn't public, but the contribution graph on that account shows the activity.
+This account (@dhabawidhi) is my public profile and home for showcase projects.
+
+<p align="center">
+  <a href="https://github.com/wikodhawi"><img src="https://streak-stats.demolab.com?user=wikodhawi&mode=weekly&theme=github-dark-blue&hide_border=true" alt="Weekly contribution streak for @wikodhawi"></a>
+</p>
 
 ## Tech stack
 
