@@ -21,6 +21,7 @@ I'm an Android engineer who builds and maintains consumer apps in **Kotlin** and
 - 🏦 **Now:** Senior Mobile Developer at **JULO**, building loan, payment and transaction features for a consumer-lending app, with occasional contributions to the iOS app.
 - 🛒 **Before:** Android engineer at **Tokopedia** (Home, Search and Recommendation widgets) and **AEON Credit Service Indonesia** (AEON Fast).
 - 👥 **Leadership:** Team Lead of the Mobile Division at **Indocyber Global Teknologi**, delivering apps for enterprise clients.
+- 🤖 **AI:** I also work with AI tools: **Claude** (including Claude Code), **ChatGPT** and **Gemini**.
 - 🎓 B.Sc. Computer Science, **IPB University**.
 
 ## Where my code lives
@@ -46,6 +47,9 @@ This account (@dhabawidhi) is my public profile and home for showcase projects.
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins">
   <img src="https://img.shields.io/badge/SonarQube-126ED3?style=flat-square&logo=sonarqubeserver&logoColor=white" alt="SonarQube">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude">
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square" alt="ChatGPT">
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini">
 </p>
 
 | Area | Tools and practices |
@@ -53,6 +57,7 @@ This account (@dhabawidhi) is my public profile and home for showcase projects.
 | **Android** | Android SDK, Jetpack, MVVM, MVP, Dagger, Kotlin Coroutines, Retrofit, ViewBinding, multi-module architecture, deeplinks, Firebase Remote Config, third-party SDK integration |
 | **Device and sensors** | Face recognition, Bluetooth beacons, GPS and geolocation |
 | **Quality and delivery** | Unit testing, SonarQube, code review, CI/CD (Jenkins), release management, regression and hotfix handling |
+| **AI tools** | Claude (including Claude Code), ChatGPT, Gemini |
 | **Also worked with** | React Native, Python, PHP/Laravel, ASP.NET MVC, C++, SQL (Oracle, SQL Server) |
 
 ## Experience
